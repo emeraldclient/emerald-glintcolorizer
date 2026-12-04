@@ -1,5 +1,5 @@
 mod.id = "glintcolorizer"
-mod.name = "GlintColorizer"
+mod.name = "Emerald Glint Colorizer"
 mod.group = "org.polyfrost"
 mod.version = "3.0.5"
 mod.description = "Change the color of the enchantment glint!"
